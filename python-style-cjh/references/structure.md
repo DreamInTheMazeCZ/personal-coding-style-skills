@@ -287,7 +287,7 @@ psycopg2는 동기다. 이벤트 루프 위에서 부르면 루프가 멈추므�
 ```python
 async def subscribe(nc: NATS):
     '''
-    NATS 농민카 직거래 데이터 수신 및 DB 적재, 시세예측 처리
+    NATS 직거래 데이터 수신 및 DB 적재, 시세예측 처리
 
     콜백을 이벤트 루프에 등록만 하고 반환한다(블로킹하지 않음).
     연결 유지 및 자동 재접속은 전달받은 NATS 클라이언트가 담당한다.
@@ -398,8 +398,8 @@ USER app
 services:
   ml-trade-price:
     build: .
-    image: ncai-ml-trade-price-analysis:latest
-    container_name: ncai-ml-trade-price-analysis
+    image: ml-trade-price-analysis:latest
+    container_name: ml-trade-price-analysis
     restart: unless-stopped
     ports:
       - "19220:8000"

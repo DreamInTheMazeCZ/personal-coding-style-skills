@@ -1,6 +1,6 @@
 # DB 접근과 데이터 처리
 
-DB에서 데이터를 꺼내 pandas로 가공하고 다시 적재하는 작업의 컨벤션. 여러 프로젝트(`NCAI-price-prediction-api`, `NCAI-ocr-automation`, `NCAI-manual-chatbot`, `NCAI-price-predictor-feature`)에서 공통으로 관찰된 형태다.
+DB에서 데이터를 꺼내 pandas로 가공하고 다시 적재하는 작업의 컨벤션. 여러 프로젝트(가격 예측 API, OCR 자동화, 매뉴얼 챗봇, 예측 피처 생성)에서 공통으로 관찰된 형태다.
 
 ## 목차
 
@@ -126,7 +126,7 @@ qm = QueryMethod()
     return self.select_execute_params(query, (file_id, cmpn_nm))
 ```
 
-기존 프로젝트 일부(`NCAI-ocr-automation`, `NCAI-manual-chatbot`)에 아래 같은 코드가 남아 있다. **SQL 인젝션이며 복제 대상이 아니다.**
+기존 프로젝트 일부(OCR 자동화, 매뉴얼 챗봇)에 아래 같은 코드가 남아 있다. **SQL 인젝션이며 복제 대상이 아니다.**
 
 ```python
 # 이렇게 쓰지 않는다
